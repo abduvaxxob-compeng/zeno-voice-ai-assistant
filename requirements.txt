@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+speechrecognition
+pydub
+google-generativeai
+edge-tts
+python-dotenv
